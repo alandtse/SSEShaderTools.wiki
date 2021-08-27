@@ -3,13 +3,13 @@ Welcome to the SSEShaderTools wiki!
 # Method to try to fix black shaders
 See https://github.com/alandtse/SSEShaderTools/issues/1 for full context.
 
-So I've zipped up 3dmigito as a [zip file](https://github.com/alandtse/SSEShaderTools/releases/download/aers2021-05-08/ShaderTools-VR-2021-05-08.7z). You need access to your numpad 1-2 to cycle through shaders and then numpad 3 to mark a shader to dump.
+So I've zipped up 3dmigito as a [zip file](https://github.com/alandtse/SSEShaderTools/releases/download/aers2021-05-08/3dmigito-x64.7z). You need access to your numpad 1-2 to cycle through shaders and then numpad 3 to mark a shader to dump.
 
 I'd suggest creating a minimal profile with Parallax for both SSE/VR. Mine only has:
 
-1. [3dmigito](https://github.com/alandtse/SSEShaderTools/releases/download/aers2021-05-08/ShaderTools-VR-2021-05-08.7z) as a Mod Injector. You know it's running because you'll see Green text on the main menu on the top center (on your desktop screen).
+1. [3dmigito](https://github.com/alandtse/SSEShaderTools/releases/download/aers2021-05-08/ShaderTools-VR-2021-05-08.7z). This needs to be unzipped directly in the SkyrimVR directory like an ENB. In vortex you can set it's Mod Type as an Engine Injector. You know it's running because you'll see Green text on the main menu on the top center (on your desktop screen).
 2. EngineFixes SE /VR depending on version
-3. Parallax ShaderPatch SE/VR
+3. Parallax ShaderPatch SE/[VR](https://github.com/alandtse/SSEShaderTools/releases/download/aers2021-05-08/ShaderTools-VR-2021-05-08.7z)
 4. Parallax Mesh Patch Collection
 5. Parallax Terrain Addon Beta
 6. Whatever Parallax mods you want to test. (I have Skyrim 3d Trees/Plants/ Wizkid Parallax Farmhouses/ whatever).
