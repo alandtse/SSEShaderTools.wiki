@@ -34,9 +34,9 @@ I. For someone with coding experience, compare the dumped shader with the list o
 II. Binary searching by disabling half the shaders until you find the one that removes the black. You'll be moving file between three directories (shader, quarantine, done). Steps are:
 1. Move half the shaders out of the shaders directory to quarantine.
 2. Restart Skyrim and look at the object.
-3a. If object is still black, it's still in the shaders directory. Move the quarantine group to the done directory.  Go to 1. 
-3b. If object is not black, it's in the quarantine directory. Move the shaders group to the done directory. Move half the quarantine group back to shaders.  Go to 2.
-3c. You only have 1 shader in the shader directory and it's black. Congrats, you found it.
+   3a. If object is still black, it's still in the shaders directory. Move the quarantine group to the done directory.  Go to 1. 
+   3b. If object is not black, it's in the quarantine directory. Move the shaders group to the done directory. Move half the quarantine group back to shaders.  Go to 2.
+   3c. You only have 1 shader in the shader directory and it's black. Congrats, you found it.
 
 **B. Dump the original VR shader we'll need to fix.**
 Repeat the dump process above in VR for the same object but disable the Parallax Shader patch. This will dump the original VR shader that we will need to fix.  Make sure it's labeled to map to the bad shader file we did earlier until we find the actual Technique ID. Then we can match the aers naming.
