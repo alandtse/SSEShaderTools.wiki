@@ -13,7 +13,7 @@ I'd suggest creating a minimal profile with Parallax for both SSE/VR. Mine only 
 4. [Parallax Mesh Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/50027)
 5. Whatever Parallax mods you want to test. (I have Skyrim 3d Trees/Plants/ [Wizkid Parallax Farmhouses](https://www.nexusmods.com/skyrimspecialedition/mods/39185)/ whatever).
 
-**Dumping the bad SSE Shader**
+**Dumping the bad VR Shader**
 1. Launch VR with everything enabled.
 2. Find a black texture.
 2. Hit numpad 2 until that texture is disabled (the black should disappear and be replaced by a grey texture). Numpad 1 scrolls backwards.
