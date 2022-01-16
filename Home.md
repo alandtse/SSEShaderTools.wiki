@@ -7,8 +7,8 @@ So I've zipped up 3dmigito as a [zip file](https://github.com/alandtse/SSEShader
 
 I'd suggest creating a minimal profile with Parallax for both SSE/VR. Mine only has:
 
-1. [3dmigito](https://github.com/alandtse/SSEShaderTools/releases/download/aers2021-05-08/ShaderTools-VR-2021-05-08.7z). This needs to be unzipped directly in the SkyrimVR directory like an ENB. In vortex you can set it's Mod Type as an Engine Injector. You know it's running because you'll see Green text on the main menu on the top center (on your desktop screen).
-2. EngineFixes [SE](https://www.nexusmods.com/skyrimspecialedition/mods/17230) /[VR](https://github.com/alandtse/EngineFixesVR/releases/download/2021-08-18/EngineFixesVR_2021-08-21_parallax_part1.7z) depending on version
+1. [3dmigito](https://github.com/alandtse/SSEShaderTools/releases/download/aers2021-05-08/3dmigito-x64.7z). This needs to be unzipped directly in the SkyrimVR directory like an ENB. In vortex you can set it's Mod Type as an Engine Injector. You know it's running because you'll see Green text on the main menu on the top center (on your desktop screen).
+2. EngineFixes [SE](https://www.nexusmods.com/skyrimspecialedition/mods/17230) /[VR](https://github.com/alandtse/EngineFixesVR/releases/tag/2022-01-15) depending on version
 3. Parallax ShaderPatch [SE](https://www.nexusmods.com/skyrimspecialedition/mods/31963)/[VR](https://github.com/alandtse/SSEShaderTools/releases/download/aers2021-05-08/ShaderTools-VR-2021-05-08.7z)
 4. [Parallax Mesh Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/50027)
 5. Whatever Parallax mods you want to test. (I have Skyrim 3d Trees/Plants/ [Wizkid Parallax Farmhouses](https://www.nexusmods.com/skyrimspecialedition/mods/39185)/ whatever).
